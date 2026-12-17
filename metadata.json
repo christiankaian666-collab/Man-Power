@@ -1,0 +1,6 @@
+{
+  "name": "Justus ShiftDesk — Working Schedule & WA Template",
+  "description": "Operational working schedule table, manpower summary, and ready-to-copy WhatsApp broadcast template generator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
